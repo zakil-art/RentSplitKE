@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "63426839428",
+    "project_id": "rentsplit-ke",
+    "storage_bucket": "rentsplit-ke.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:63426839428:android:d539ef7b96a91bb98b13d1",
+        "android_client_info": {
+          "package_name": "com.example.rentsplitke"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCIsk0yP1f2ytFOu7AZqDXWogrTcJWt7V8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
